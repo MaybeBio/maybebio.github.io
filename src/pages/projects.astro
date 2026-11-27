@@ -40,6 +40,14 @@ import HorizontalCard from "../components/HorizontalCard.astro";
     url="https://github.com/MaybeBio/IDRInter_seq"
     badge="Transformer"
   />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="pySIFTS"
+    img="/proj_sifts.webp"
+    desc="SIFTS PDB ↔ UniProt mapping, entity dissection, and an interactive sequence-coverage viewer — for any RCSB entry or local structure file."
+    url="https://github.com/MaybeBio/pySIFTS"
+    badge="PDB ↔ UniProt mapping"
+  />
 
 
   <div>
@@ -73,7 +81,7 @@ import HorizontalCard from "../components/HorizontalCard.astro";
   <HorizontalCard
     title="PDB-MD-Suite"
     img="/proj_md.webp"
-    desc="Pre- and post-processing toolkit for PDB/MMCIF structure files in molecular dynamics workflows."
+    desc="Pre- and post-processing toolkit for PDB/MMCIF structure files in molecular dynamics workflows, plus a reproducible, end-to-end GROMACS MD pipeline for DNA + zinc-finger complexes."
     url="https://github.com/MaybeBio/PDB-MD-Suite"
     badge="Molecular dynamic workflows"
   />
@@ -112,6 +120,35 @@ import HorizontalCard from "../components/HorizontalCard.astro";
     desc="Lightning-Hydra-Template · PyTorch Lightning 2.5.5 · Hydra 1.4 · HuggingFace Ecosystem · Optuna · Visualization & Interpretability. This repository distills the Lightning-Hydra-Template plus the official documentation and example code of the surrounding deep-learning ecosystem into a unified Claude Code Skill — a structured knowledge base covering the full ML engineering stack from project scaffolding to model training, hyperparameter optimization, experiment tracking, and interpretability."
     url="https://github.com/MaybeBio/Pytorch-Template-Skill"
     badge="Claude Code skill for pytorch ecosystem"
+  />
+
+
+  <div>
+    <div class="text-3xl w-full font-bold mb-5">Omics analysis</div>
+  </div>
+
+  <HorizontalCard
+    title="seqout-fetch"
+    img="/proj_sc.png"
+    desc="Search available single-cell and spatial transcriptomics data for you using public seqout.org endpoints."
+    url="https://github.com/MaybeBio/seqout-fetch"
+    badge="Single-cell and Spatial transcriptomics"
+  />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="Single-cell-Omics-Skill"
+    img="/proj_scskill.png"
+    desc="Empower single-cell best practices for your next analysis, compatible with diverse scenarios including single-cell multi-omics and spatial transcriptomics analysis."
+    url="https://github.com/MaybeBio/Single-cell-Omics-Skill"
+    badge="Claude Code skill for Single cell multi-omics analysis"
+  />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="Bulk-Omics-Skill"
+    img="/proj_bulkskill.png"
+    desc="Claude code skill for bulk multi-omics data analysis & QA."
+    url="https://github.com/MaybeBio/Bulk-Omics-Skill"
+    badge="Claude Code skill for bulk multi-omics analysis"
   />
 
   <div>
@@ -157,6 +194,22 @@ import HorizontalCard from "../components/HorizontalCard.astro";
     url="https://github.com/MaybeBio/Repo-Inspector"
     badge="Python repository analysis"
   />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="sjtu-thesis"
+    img="/proj_sjtu.png"
+    desc="Search and Batch Download Tool for Master's and Doctoral Dissertations of SJTU."
+    url="https://github.com/MaybeBio/sjtu-thesis"
+    badge="SJTU Thesis"
+  />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="GitHub_One4All_Extension"
+    img="/proj_git14.png"
+    desc="GitHub Web Extension: One button to open 33 GitHub repository derivative tools."
+    url="https://github.com/MaybeBio/GitHub_One4All_Extension"
+    badge="GitHub Web Extension"
+  />
 
   <div>
     <div class="text-3xl w-full font-bold mb-5 mt-10">Research Automation</div>
@@ -184,5 +237,29 @@ import HorizontalCard from "../components/HorizontalCard.astro";
     desc="Automated Literature Alert Template for Biomedical and Computational Interdisciplinary Research. Automatically track the latest papers on PubMed · arXiv · bioRxiv · medRxiv · chemRxiv periodically via GitHub Actions, save duplicates, generate weekly Issue reports, and leverage Zotero and AI tools for screening and intensive reading."
     url="https://github.com/MaybeBio/Daily-Paper-noAgent-Template"
     badge="Paper Automation"
+  />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="Daily-Free-LLM"
+    img="/proj_llm.png"
+    desc="Collect, probe, and track free LLM APIs, and aggregate them into a local OpenAI-compatible endpoint."
+    url="https://maybebio.github.io/Daily-Free-LLM/"
+    badge="Tacking free llm APIs"
+  />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="Daily-Free-Dev"
+    img="/proj_dev.png"
+    desc="Collect free quotas, trial credits and student plans for CPU/GPU cloud, VPS/cloud servers, serverless and notebooks, verify and archive records daily."
+    url="https://maybebio.github.io/Daily-Free-Dev/"
+    badge="Tacking free computing resources"
+  />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="Daily-Code-Agent-Template"
+    img="/proj_code.png"
+    desc="Automated Research Code Repository (GitHub repo) Tracker + AI Deep Reading Template. Use GitHub Actions to automatically "search your research field for you" every week: daily free metadata streams + weekly blind keyword search → merge and deduplicate → LLM scoring based on README files → high-score repositories Extract code corpora (source code / documentation / build files; data and binaries are not ingested) + snapshot archiving of AI wikis (DeepWiki · Code Wiki · zread) → LLM generates a "Code Card" → create a GitHub Issue weekly report → deploy a fully searchable Pages site."
+    url="https://github.com/MaybeBio/Daily-Code-Agent-Template"
+    badge="Code Tracking Automation"
   />
 </BaseLayout>
